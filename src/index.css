@@ -1,13 +1,36 @@
-body {
+/* Global styles for HamSuffer */
+* {
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #0f0f1a;
+  color: #c8d6e5;
+}
+
+/* Make sure inputs look good on all browsers */
+input, textarea, select {
+  font-family: inherit;
+}
+
+/* Remove default list styles */
+ul {
+  list-style: none;
+}
+
+/* Smooth link transitions */
+a {
+  transition: opacity 0.2s;
+}
+
+a:hover {
+  opacity: 0.8;
+}
+
+/* Button hover effect */
+button:hover {
+  opacity: 0.9;
 }
